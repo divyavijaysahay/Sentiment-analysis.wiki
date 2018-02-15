@@ -4,7 +4,7 @@ Mobile and Desktop Application Analyze facial features of individuals and audien
 ## Mobile App
 Multiple Face scan and live reaction analysis:
 
-![Multiple face scan](https://raw.githubusercontent.com/divyavijaysahay/Sentiment-analysis/master/Screenshot_app.png)
+<img src="https://github.com/divyavijaysahay/Sentiment-analysis/blob/master/Screenshot_app.png" height="720" width="480">
 
 ## Applications:
 * Psychiatrist consultation to gather data on a patient's current well-being
